@@ -1,5 +1,7 @@
 Welcome to the TypeScript wiki!
 
+TypeScript  is a syntactical superset of JavaScript. 
+
 ### Java Script:
 
 JavaScript has a dynamic type system .
@@ -16,5 +18,5 @@ Disadvantages:
 
 Difficult to ensure type safety while passing objects.
 
-Code can be messy unless patterns are followed.
+Code can be messy unless javascript patterns are used.
 

@@ -1,6 +1,6 @@
 Welcome to the TypeScript wiki!
 
-TypeScript  is a syntactical superset of JavaScript. When the lines of code increases for enterprise applications TypeScript features help organize your project.
+TypeScript  is a syntactical superset of JavaScript that compiles to javascript. When the lines of code increases for enterprise applications TypeScript features help organize your project.
 
 ### Java Script:
 

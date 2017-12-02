@@ -20,3 +20,10 @@ Difficult to ensure type safety while passing objects.
 
 Code can be messy unless javascript patterns are used.
 
+TypeScript features:
+
+Supports standard javascript code
+provides encapsulation through classes and modules.
+support for constructors , properties and modules.
+define interfaces.
+intellisense and syntax checking.

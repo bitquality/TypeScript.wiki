@@ -34,3 +34,9 @@ support for constructors , properties and modules.
 define interfaces.
 
 intellisense and syntax checking.
+
+Type script extension: ts
+
+Type script compiler : tsc firstscript.ts
+
+TypeScript has Module/NameSpace -> Class/Interface -> Fields, Constrcutor, Properties, Functions.

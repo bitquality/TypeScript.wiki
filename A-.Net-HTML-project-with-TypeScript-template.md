@@ -1,6 +1,6 @@
 Welcome to the TypeScript wiki!
 
-Java Script:
+### Java Script:
 
 JavaScript has a dynamic type system .
 

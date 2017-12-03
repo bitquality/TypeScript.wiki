@@ -49,3 +49,5 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and
 
 
 Strict equality === compares two values for equality. Neither value is implicitly converted to some other value before being compared. If the values have different types, the values are considered unequal. 
+
+In javascript two different objects (even if they both have zero or the same exact properties) will never compare equally.

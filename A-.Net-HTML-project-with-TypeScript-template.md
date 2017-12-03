@@ -40,3 +40,12 @@ Type script extension: ts
 Type script compiler : tsc firstscript.ts
 
 TypeScript has Module/NameSpace -> Class/Interface -> Fields, Constrcutor, Properties, Functions.
+
+
+
+In javascript Loose equality using ==, compares two values for equality, after converting both values to a common type. Please refer to the table at below link to see which operand is converted to what type :
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness
+
+
+Strict equality === compares two values for equality. Neither value is implicitly converted to some other value before being compared. If the values have different types, the values are considered unequal. 

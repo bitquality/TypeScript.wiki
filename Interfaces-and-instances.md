@@ -1,3 +1,7 @@
 If you want an empty object of an interface, you can do just:
 
 `var modal = <IModal>{};`
+
+or
+
+`modal: IModal = <IModal>{}`
